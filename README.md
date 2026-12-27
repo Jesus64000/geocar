@@ -34,13 +34,13 @@
 ## 🏗️ Arquitectura
 
 ```mermaid
-flowchart LR
-    APP["GeoCar App<br/>Flutter / Dart"] --> AUTH["Firebase Auth<br/>+ Google Sign-In"]
+graph LR
+    APP["GeoCar App - Flutter / Dart"] --> AUTH["Firebase Auth + Google Sign-In"]
     APP --> FS[("Cloud Firestore")]
     APP --> ST["Firebase Storage"]
     APP --> FCM["Firebase Messaging (FCM)"]
-    APP --> MAPS["Google Maps + Geolocator<br/>+ Polylines"]
-    APP --> CF["Cloud Functions<br/>(functions/)"]
+    APP --> MAPS["Google Maps + Geolocator"]
+    APP --> CF["Cloud Functions"]
 ```
 
 ---
